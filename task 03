@@ -22,11 +22,11 @@ def check_password_strength(password):
         print("- Must include at least one special character.")
 
     if errors == 0:
-        return "Strong ✅"
+        return "Strong "
     elif errors <= 2:
-        return "Moderate ⚠️"
+        return "Moderate "
     else:
-        return "Weak ❌"
+        return "Weak "
 
 password = input("Enter your password: ")
 strength = check_password_strength(password)
